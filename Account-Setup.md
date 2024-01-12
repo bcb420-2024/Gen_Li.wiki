@@ -19,5 +19,7 @@ Setting up all the accounts needed for the BCB420 course
 ```docker pull risserlin/bcb420-base-image```
 * Run the following command to create a container:\
 
-<code>docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024</code>
+<code>
+docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024
+</code>
 ``````
