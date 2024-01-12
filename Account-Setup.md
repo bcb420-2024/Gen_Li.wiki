@@ -29,3 +29,5 @@ docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:
 ```
 docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
 ```
+* Open a web browser to localhost:8787 and log in with username: rstudio and password: changeit to rstudio on the webpage
+* Create some files on the desktop to check if it works. 
