@@ -14,5 +14,5 @@ Setting up all the accounts needed for the BCB420 course
 
 ### Docker installation 
 * Downloaded Docker for Mac with Apple chip from [here](https://www.docker.com/products/docker-desktop/)
-* Pulled the image created by using the command found [here](https://hub.docker.com/r/risserlin/bcb420-base-image)
+* Pulled the image created by using the command found [here](https://hub.docker.com/r/risserlin/bcb420-base-image)\
 `docker pull risserlin/bcb420-base-image`
