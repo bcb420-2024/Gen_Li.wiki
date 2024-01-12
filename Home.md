@@ -3,6 +3,6 @@ You can reach me at reaganree.li@mail.utoronto.ca
 
 # Table of Contents
 ## Assignment Journal Entries
-1. Account Set up
+1. [Account Setup](https://github.com/bcb420-2024/Gen_Li/wiki/Account-Setup)
 
 ## Reading Journal Entries
