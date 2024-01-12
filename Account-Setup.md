@@ -36,3 +36,6 @@ docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 
 * Account are set up successfully 
 * Installed and Ran the docker and image provided successfully
 * Next step: read General course prep and R Refresher and prepare for the upcoming quiz
+
+
+{{CC-BY}}
