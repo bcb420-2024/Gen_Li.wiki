@@ -2,9 +2,9 @@
 Setting up all the accounts needed for the BCB420 course
 ## Estimate duration
 * Time estimated: 2 h
-* taken 2 h
-* date started: 2024-01-12
-* date completed: 2024-01-12
+* Taken 2 h
+* Date started: 2024-01-12
+* Date completed: 2024-01-12
 
 ## Things done:
 ### Setting up GitHub repo
