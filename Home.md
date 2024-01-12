@@ -1,4 +1,5 @@
-Welcome to the Gen Li's wiki! I am Reagan(Gen) Li, specializing in Bioinformatics and Computational Biology. 
+Welcome to the Gen Li's wiki! 
+I am Reagan(Gen) Li, specializing in Bioinformatics and Computational Biology. 
 You can reach me at reaganree.li@mail.utoronto.ca
 
 # Table of Contents
