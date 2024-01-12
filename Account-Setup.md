@@ -23,3 +23,5 @@ docker pull risserlin/bcb420-base-image
 ```
 docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024
 ```
+* Found that command that creates the container could pull the image automatically.
+* 
