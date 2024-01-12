@@ -17,5 +17,5 @@ Setting up all the accounts needed for the BCB420 course
 * Register using the GitHub account
 * Pulled the image created by using the command found [here](https://hub.docker.com/r/risserlin/bcb420-base-image)\
 `docker pull risserlin/bcb420-base-image`
-* Run the following command to create a container:
+* Run the following command to create a container:\
 `docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024`
