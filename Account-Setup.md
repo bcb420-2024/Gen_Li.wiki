@@ -19,10 +19,10 @@ Setting up all the accounts needed for the BCB420 course
 ```
 docker pull risserlin/bcb420-base-image
 ```
-* Run the following command to create a container:
+* Run the following command to create a container (`--rm` indicates the deletion of container after exiting):
 ```
 docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024
 ```
-- The `--rm` indicates the deletion of container after exiting.
+
 * Found that command that creates the container could pull the image automatically.
 * 
