@@ -32,7 +32,7 @@ docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 
 * Open a web browser to localhost:8787 and log in with username: rstudio and password: changeit to rstudio on the webpage
 * Create some files on the desktop to check if it works. (it works)
 
-### Conclusion and Outlook
+## Conclusion and Outlook
 * Account are set up successfully 
 * Installed and Ran the docker and image provided successfully
 * Next step: read General course prep and R Refresher and prepare for the upcoming quiz
