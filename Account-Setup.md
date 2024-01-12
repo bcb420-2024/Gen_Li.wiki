@@ -21,11 +21,11 @@ docker pull risserlin/bcb420-base-image
 ```
 * Run the following command to create a container (`--rm` indicates the deletion of container after exiting):
 ```
-docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024
+docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
 ```
 
 * Found that command that creates the container could pull the image automatically.
 * To make sure that the container could be kept, remove `--rm`:
 ```
-docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024
+docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64
 ```
