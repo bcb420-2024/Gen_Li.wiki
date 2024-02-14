@@ -8,7 +8,7 @@ Create own Dockerfile to build new image and perform some matrix-related things 
 
 ## Things done:
 ### Create Docker file based on the course base docker image [bcb420-base-image](https://q.utoronto.ca/(https//hub.docker.com/repository/docker/risserlin/bcb420-base-image)
-* Use `FROM risserlin/bcb420-base-image:winter2024-arm64` command to indicate the base of my own image to be created
+* Use `FROM risserlin/bcb420-base-image:winter2024-arm64` command to indicate the base of my image
 * Use commands `RUN R -e 'BiocManager::install(<Package name>)'` to install packages from Bioconductor
 
   ```
