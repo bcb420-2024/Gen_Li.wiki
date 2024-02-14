@@ -23,9 +23,10 @@ Create own Dockerfile to build new image and perform some matrix-related things 
   ```
 
 
-### Create Docker image based on the new image 
-* Get into the directory of Dockerfile 
-* Run command `docker build -t <Image name> .` to build the new image based on the Dockerfiles.
+### Create Docker image based on the new Dockerfile 
+* Get into the directory of Dockerfile `cd <directory>`
+* Run command `docker build -t <Image name> .` to build the new image based on the new Dockerfile
+* It took 282.2s to build the image 
 
 ## Conclusion and Outlook
 * 
