@@ -1,4 +1,4 @@
-## Objective:
+## Goal:
 Create own Dockerfile to build new image and perform some matrix-related things in a created Notebook
 ## Estimate duration
 * Time estimated: 2 h
@@ -33,6 +33,7 @@ Create own Dockerfile to build new image and perform some matrix-related things 
   ```
   docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 0d899a537d752b5769d85746313c89655ac030b6f00e96c6ca5644029b521128
    ```
+* Go to `localhost:8787` to sue Rstudio, three required packages `DESeq2, pheatmap, enrichplot` can be loaded properly
 
 ## Conclusion and Outlook
 * 
