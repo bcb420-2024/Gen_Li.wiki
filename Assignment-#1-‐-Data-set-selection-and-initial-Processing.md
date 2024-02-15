@@ -10,6 +10,7 @@ Confirm which data to use and perform initial processing on the data:
 
 ## Things done:
 ### Double check the dataset according to the criteria in the assignment instruction
+* Got the data from [GEO](https://www.ncbi.nlm.nih.gov/geo/)
 * With good coverage (58395 genes)
 * Not much older than ten years (published in 2022);
 * With sufficient numbers of replicates (15 replicates)
@@ -18,6 +19,7 @@ Confirm which data to use and perform initial processing on the data:
 * Mapped to unique human gene identifiers (all genes are mapped to Ensembl IDs)
 * The data comes from human lung cancer cell line H1299
 * The data comes from RNA-sequencing
+* Confirm the data [GSE199089](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199089) is a good choice
 * Claim the dataset on the dataset signup page of the [Student Wiki](https://github.com/bcb420-2024/Student-wiki/wiki/BCB420--2024-Student-Wiki)
 ###
 
