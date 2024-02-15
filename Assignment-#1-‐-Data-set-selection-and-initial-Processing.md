@@ -1,5 +1,7 @@
 ## Goals:
-S
+Confirm which data to use and perform initial processing on the data:
+* Prepare a Notebook that will produce a clean, normalized dataset
+
 ## Estimate duration
 * Time estimated: 10 h
 * Taken 3 h
@@ -7,8 +9,17 @@ S
 * Date completed: 2024-02-15
 
 ## Things done:
-### Do 
-* 
+### Double check the dataset according to the criteria in the assignment instruction
+* With good coverage (58395 genes)
+* Not much older than ten years (published in 2022);
+* With sufficient numbers of replicates (15 replicates)
+* Collected under interesting conditions (absence vs. presence of glutamine (Gln) or glucose (Gluc) or NH4+)
+* Contains at least 2 classes, or conditions to enable differential expression calculation (Gln, Glu, Gln/Glu, Glu/NH4+, control)
+* Mapped to unique human gene identifiers (all genes are mapped to Ensembl IDs)
+* The data comes from human lung cancer cell line H1299
+* The data comes from RNA-sequencing
+* Claim the dataset on the dataset signup page of the [Student Wiki](https://github.com/bcb420-2024/Student-Wiki/wiki)
+###
 
 ### Mak
 * 
