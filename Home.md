@@ -6,5 +6,5 @@ You can reach me at reaganree.li@mail.utoronto.ca
 ## Assignment Journal Entries
 1. [Account Setup](https://github.com/bcb420-2024/Gen_Li/wiki/Account-Setup)
 2. [Homework Assignment-Docker](https://github.com/bcb420-2024/Gen_Li/wiki/Docker)
-3. [Homework Assignment-Data selection] ()
+3. [Homework Assignment-Data selection] (https://github.com/bcb420-2024/Gen_Li/wiki/Homework-Assignment%E2%80%90Data-selection)
 ## Materials and Readings Journal Entries
