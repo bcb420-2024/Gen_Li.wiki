@@ -18,7 +18,7 @@ Confirm which data to use and perform initial processing on the data:
 * Mapped to unique human gene identifiers (all genes are mapped to Ensembl IDs)
 * The data comes from human lung cancer cell line H1299
 * The data comes from RNA-sequencing
-* Claim the dataset on the dataset signup page of the [Student Wiki](https://github.com/bcb420-2024/Student-Wiki/wiki)
+* Claim the dataset on the dataset signup page of the [Student Wiki](https://github.com/bcb420-2024/Student-wiki/wiki/BCB420--2024-Student-Wiki)
 ###
 
 ### Mak
