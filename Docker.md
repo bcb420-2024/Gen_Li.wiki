@@ -29,7 +29,7 @@ Create own Dockerfile to build new image and perform some matrix-related things 
 * It took 282.2s to build the image
 
 ### Create a container based on my image and use Rstudio in the local host
-* Run command to crate the container, `0d899a537d752b5769d85746313c89655ac030b6f00e96c6ca5644029b521128` is the ID copied from the Dover App specific for my image
+* Run command to crate the container, `0d899a537d752b5769d85746313c89655ac030b6f00e96c6ca5644029b521128` is the ID copied from the Docker App specific for my image
   ```
   docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 0d899a537d752b5769d85746313c89655ac030b6f00e96c6ca5644029b521128
    ```
