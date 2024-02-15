@@ -1,4 +1,4 @@
-## Goal:
+## Goals:
 Create own Dockerfile to build new image and perform some matrix-related things in a created Notebook
 ## Estimate duration
 * Time estimated: 2 h
