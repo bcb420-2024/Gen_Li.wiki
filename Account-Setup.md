@@ -1,4 +1,4 @@
-## Objective:
+## Goals:
 Setting up all the accounts needed for the BCB420 course
 ## Estimate duration
 * Time estimated: 2 h
