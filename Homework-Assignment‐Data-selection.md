@@ -30,12 +30,13 @@ Select recently published Bulk RNAseq Human RNA data that has finished the pre-p
 * The paper aims to explore the response of lipogenic genes (in lung cancer H1299 cells) to absence vs. presence of glutamine (Gln) or glucose (Gluc) or NH4+
 * Go through the [paper](https://pubmed.ncbi.nlm.nih.gov/35534729/) and learn that 15 samples are included in the project, which are Gln1, Gln2, Gln3, Glu1, Glu2, Glu3, Glu_Gln_1, Glu_Gln_2, Glu_Gln_3, Glu_NH4_1, Glu_NH4_2, Glu_NH4_3, ctrl1, ctrl2, ctrl3 
 * 58395 genes are included in the raw counts matrix, which is a relatively good coverage
+* It has both control groups and groups with different conditions
 
-###
+### Put the link to the dataset on to [Wiki page](https://github.com/bcb420-2024/Student-wiki/wiki/BCB420--2024-Student-Wiki#user-content-Assignment_1__Sign_up_page)
 
 
 ## Conclusion and Outlook
-* 
+* The initial selection of data is finished
 
 
 
