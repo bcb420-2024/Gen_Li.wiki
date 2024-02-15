@@ -26,6 +26,12 @@ Select recently published Bulk RNAseq Human RNA data that has finished the pre-p
 * It has a clear publication related to it
 * The publication comes from `Nature Metabolism`, which is reliable
 * The paper is published in 2022, which is relatively new
+* Download the data and found that the data is a matrix whose row names are genes, column names are samples. The counts in the matrix are integers 
+* The paper aims to explore the response of lipogenic genes (in lung cancer H1299 cells) to absence vs. presence of glutamine (Gln) or glucose (Gluc) or NH4+
+* Go through the [paper](https://pubmed.ncbi.nlm.nih.gov/35534729/) and learn that 15 samples are included in the project, which are Gln1, Gln2, Gln3, Glu1, Glu2, Glu3, Glu_Gln_1, Glu_Gln_2, Glu_Gln_3, Glu_NH4_1, Glu_NH4_2, Glu_NH4_3, ctrl1, ctrl2, ctrl3 
+* 58395 genes are included in the raw counts matrix, which is a relatively good coverage
+
+###
 
 
 ## Conclusion and Outlook
