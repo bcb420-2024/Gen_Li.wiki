@@ -9,4 +9,5 @@ You can reach me at reaganree.li@mail.utoronto.ca
 3. [Homework Assignment-Data selection](https://github.com/bcb420-2024/Gen_Li/wiki/Homework-Assignment%E2%80%90Data-selection)
 4. [Assignment #1-Data set selection and initial Processing](https://github.com/bcb420-2024/Gen_Li/wiki/Assignment-%231-%E2%80%90-Data-set-selection-and-initial-Processing)
 5. [Homework assignment-Annotation sources](https://github.com/bcb420-2024/Gen_Li/wiki/Homework-assignment%E2%80%90Annotation-sources)
+6. [Assignment #2-Differential Gene expression and Preliminary ORA]
 ## Materials and Readings Journal Entries
