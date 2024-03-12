@@ -44,6 +44,91 @@ Based on the result of MDS, samples with the same conditions cluster with each o
 * I also need to decide which model to use for DE analysis. Since Quasi likelihood model is widely used for more complicated models and is highly recommended for bulk RNASeq experiments, I choose to use it.
 * I did not find a clear instruction on how to compare multiple groups with different conditions with the control group in one function, so I just decided to compare each of them with the control group and maybe combine them later (not sure, perhaps I can just compare them separately)
 * I also need to choose which method to use for the correction of multiple hypothesis testing. Actually we did not cover this part in detail in lecture, so I search for some information on Google. BH (Benjamni Hochberg) method is a widely used method that offers a good balance between controlling false discoveries and maintaining statistical power, making it suitable for a wide range of applications. Therefore, I choose to use it (also this is the recommended method from the lecture).
+* All threshold used for significance in the analysis are set to 0.05 (since it is a well-known and widely-used value)
+* The result turns out to be pretty good, which is cool, details about the result could be found at my [R notebook](https://github.com/bcb420-2024/Gen_Li/blob/main/A2_Differential_Gene_expression_and_Preliminary_ORA/A2_Gen_LI.html)
+
+### Visualization for the DE results
+* I visualized the result with heat map and volcano plot
+* I really like the plots here, so I record the codes for future references:
+* Codes for HeatMap
+```
+top_hits <- rownames(Gluvsctrl_result$table)[Gluvsctrl_result$table$FDR<0.05]
+heatmap_matrix_tophits <- t(
+  scale(t(heatmap_matrix[which(rownames(heatmap_matrix) %in% top_hits),])))
+
+if(min(heatmap_matrix_tophits) == 0){
+  heatmap_col = colorRamp2(c( 0, max(heatmap_matrix_tophits)),
+                           c( "white", "red"))
+} else {
+  heatmap_col = colorRamp2(c(min(heatmap_matrix_tophits), 0,
+                             max(heatmap_matrix_tophits)), c("blue", "white", "red"))
+}
+
+
+# Add annotations to heatmap
+group_condition <- unique(group)
+unique_conditioncolors <- rainbow(n = length(group_condition))
+names(unique_conditioncolors) <- group_condition
+
+annotation <- HeatmapAnnotation(df = data.frame(
+  conditions = group),
+  col = list(conditions = unique_conditioncolors),
+  show_legend = TRUE)
+
+Heatmap(as.matrix(heatmap_matrix_tophits),
+       top_annotation = annotation, 
+       name = "Value",
+       cluster_rows = TRUE,
+       cluster_columns = TRUE,
+       show_row_dend = TRUE,
+       show_column_dend = TRUE,
+       col=heatmap_col,
+       show_column_names = FALSE,
+       show_row_names = FALSE,
+       show_heatmap_legend = TRUE,
+       column_title =("Top hits Glu vs Control")
+)
+```
+* Codes for Volcano Plot
+```
+cols <- c("Up" = "#ffad73", "Down" = "#26b3ff", "No Significant Change" = "grey") 
+
+genes_interest <- result %>%
+  filter(symbol %in% c("SREBF1", "SREBF2", "ACLY", "ACACA", "FASN", "SCD1", "HMGCR", "LDLR"))
+
+
+ggplot(data = result,
+       aes(x = logFC,
+           y = -log10(FDR))) + 
+  geom_point(aes(colour = gene_type), 
+             alpha = 0.6, 
+             shape = 16,
+             size = 1) + 
+  geom_point(data = genes_interest,
+             shape = 21,
+             size = 2, 
+             fill = "firebrick", 
+             colour = "black") + 
+  geom_hline(yintercept = -log10(0.05),
+             linetype = "dashed") + 
+  geom_vline(xintercept = c(log2(0.5), log2(2)),
+             linetype = "dashed") +
+  geom_label_repel(data = genes_interest, # Add labels last to appear as the top layer  
+                   aes(label = symbol),
+                   force = 2,
+                   nudge_y = 1) +
+  scale_colour_manual(values = cols) + 
+  scale_x_continuous(breaks = c(seq(-5, 5, 1))) +
+  scale_y_continuous(breaks = c(seq(0, 85, 10))) +
+  labs(title = "Gene expression changes in Gln vs ctrl",
+       x = "log2(fold change)",
+       y = "-log10(FDR)",
+       colour = "Expression \nChange") +
+  theme_bw() + # Select theme with a white background  
+  theme(panel.border = element_rect(colour = "black", fill = NA, size= 0.5),    
+        panel.grid.minor = element_blank(),
+        panel.grid.major = element_blank())
+```
  
 
 ###
