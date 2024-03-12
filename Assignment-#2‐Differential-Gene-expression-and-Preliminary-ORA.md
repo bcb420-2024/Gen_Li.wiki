@@ -132,6 +132,18 @@ ggplot(data = result,
 * After the DE analysis, up-regulated genes and down-regulated genes are extracted for over-representation analysis (ORA). I decided to use the g:profiler to perform the analysis (it is the easiest to use).
 * A bit struggled to choose which data source to use, there are lots of options, so I decided to keep them as default. I also found that the default sources are relatively sufficient.
 * It is pretty impressive that my result matches well with the what the authors did in the original [paper](https://pubmed.ncbi.nlm.nih.gov/35534729/)(Cheng et al. 2022), the lots of appearances of pathways related to transportations and localizations may indicate that there are some processes about secretion are activated. 
+* gprofiler codes for future use
+```
+gprofiler_results_up <- gost(query = upregulated_genes ,
+                          significant=FALSE,
+                          ordered_query = TRUE,
+                          exclude_iea = TRUE,
+                          correction_method = "fdr",
+                          organism = "hsapiens",
+                          source = c("REAC","WP","GO:BP"))
+#get the gprofiler results table
+enrichment_results_up <- gprofiler_results_up$result
+```
 
 ###
 
