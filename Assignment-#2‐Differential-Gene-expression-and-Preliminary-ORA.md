@@ -145,11 +145,6 @@ gprofiler_results_up <- gost(query = upregulated_genes ,
 enrichment_results_up <- gprofiler_results_up$result
 ```
 
-###
-
-### Mak
-* 
-
-
 ## Conclusion and Outlook
-* 
+* I still find the interpretation part to be a bot difficult for me, which may indicate that I need to really improve my skills to interpret data and extract hidden information from the data.
+* How to make sure that loading data succeed, cause I usually have questions about "when instructors knit my R notebook, how to make sure that they do not need to change the file path to knit the html successfully" (I tried to load from the GitHub repo directly, but no methods I found works for me). This is the same for including images directly from the GitHub repo in my R notebook. 
