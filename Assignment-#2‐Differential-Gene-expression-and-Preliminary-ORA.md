@@ -48,8 +48,7 @@ Based on the result of MDS, samples with the same conditions cluster with each o
 * The result turns out to be pretty good, which is cool, details about the result could be found at my [R notebook](https://github.com/bcb420-2024/Gen_Li/blob/main/A2_Differential_Gene_expression_and_Preliminary_ORA/A2_Gen_LI.html)
 
 ### Visualization for the DE results
-* I visualized the result with heat map and volcano plot
-* I really like the plots here, so I record the codes for future references:
+* I visualized the result with heat map and volcano plot, which I really like, so record the codes for future references:
 * Codes for HeatMap
 ```
 top_hits <- rownames(Gluvsctrl_result$table)[Gluvsctrl_result$table$FDR<0.05]
@@ -129,7 +128,10 @@ ggplot(data = result,
         panel.grid.minor = element_blank(),
         panel.grid.major = element_blank())
 ```
- 
+### Thresholded over-representation analysis
+* After the DE analysis, up-regulated genes and down-regulated genes are extracted for over-representation analysis (ORA). I decided to use the g:profiler to perform the analysis.
+* A bit struggled to choose which data source to use, there are lots of options, so I decided to keep them as default. I also found that the default sources are relatively sufficient.
+* It is pretty impressive that my result matches well with the what the authors did in the original [paper](https://pubmed.ncbi.nlm.nih.gov/35534729/)(Cheng et al. 2022), the lots of appearances of pathways related to transportations and localizations may indicate that there are some processes about secretion are activated. 
 
 ###
 
