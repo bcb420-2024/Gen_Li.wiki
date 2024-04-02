@@ -140,10 +140,12 @@ plot_density <- function(input_matrix, title) {
          merge = TRUE, bg = "gray90")
 }
 ```
-
+* Chose to apply the TMM (Trimmed Mean of M-values) normalization technique to my data, since TMM is sample-based, and the data comes from the research is focusing on the difference between samples. 
+* The normalization uses package edgeR
 
 ## Conclusion and Outlook
-* 
+* The final coverage of my dataset is 13930 genes in the end, still 15 samples included in the dataset
+* I want to try some other normalization techniques
 
 
 
