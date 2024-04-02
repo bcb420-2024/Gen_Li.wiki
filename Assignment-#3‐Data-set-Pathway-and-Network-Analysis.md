@@ -6,7 +6,7 @@ In general, the original data with ID [GSE199089](https://www.ncbi.nlm.nih.gov/g
 
 In Assignment 1, the data was processed with quality control and normalization. Also all Ensembl IDs are mapped to HUGO gene symbols. The normalized data has HUGO gene symbols as its row names, sample IDs/conditions as its column names, each cell of the matrix contains the normalized expression value of each gene in each sample. 
 
-In Assignment 2, the differential Gene expression analysis were performed first on normalized data from Assignment 1 using edgeR package. Then all genes are sorted by the rank value calculated by the formula (-log10(pvalue) * sign(logFC)), which will be used in this assignment for non-thresholded gene set enrichment analysis.
+In Assignment 2, the differential Gene expression analysis were performed first on normalized data from Assignment 1 using edgeR package. Then all genes are sorted by the rank value calculated by the formula `(-log10(pvalue) * sign(logFC))`, which will be used in this assignment for non-thresholded gene set enrichment analysis.
 
 ## Estimate duration
 * Time estimated: 10 h
