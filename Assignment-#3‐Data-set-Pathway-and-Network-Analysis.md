@@ -24,7 +24,7 @@ In Assignment 2, the differential Gene expression analysis were performed first 
 * Other details can be found in the [notebook](https://github.com/bcb420-2024/Gen_Li/blob/main/A3_Data_set_Pathway_and_Network_Analysis/A3_Gen_LI.html)
 
 ### Visualization for the DSEA results
-* I downloaded the Cutoscape App first, and install the EnrichmentMap, WordCloud, ClusterMaker and Autoannotate into Cytoscape. Then I tried to plot the Enrichment Map.
+* I downloaded the Cytoscape App first, and install the EnrichmentMap, WordCloud, ClusterMaker and Autoannotate into Cytoscape. Then I tried to plot the Enrichment Map.
 * When choosing the FDR q-value cutoff. I struggled a bit. Since usually we use 0.05 as the threshold, but the recommended value of the tutorial is 0.0001. Since I got the GSEA result that a few hundreds or even a thousand gene sets are significant with the FDR threshold 0.25. So I think 0.0001 would be a better choice to filter out more gene sets.
 * When annotating the Enrichment Map, I am a bit confused that my clusters of gene sets are completely separated with each other without edges between them. The enrichment map annotation from the tutorial still keeps some edges between clusters. Maybe it is caused by the tight FDR cutoff. But I decided to continue with this, since the enrichment map looks good and the scale of the map is good.
 * Add legends manually. I used to expect that there are some automatic legends functions.
