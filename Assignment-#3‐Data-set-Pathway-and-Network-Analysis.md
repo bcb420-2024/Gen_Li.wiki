@@ -26,9 +26,15 @@ In Assignment 2, the differential Gene expression analysis were performed first 
 ### Visualization for the DSEA results
 * I downloaded the Cutoscape App first, and install the EnrichmentMap, WordCloud, ClusterMaker and Autoannotate into Cytoscape. Then I tried to plot the Enrichment Map.
 * When choosing the FDR q-value cutoff. I struggled a bit. Since usually we use 0.05 as the threshold, but the recommended value of the tutorial is 0.0001. Since I got the GSEA result that a few hundreds or even a thousand gene sets are significant with the FDR threshold 0.25. So I think 0.0001 would be a better choice to filter out more gene sets.
+* When annotating the Enrichment Map, I am a bit confused that my clusters of gene sets are completely separated with each other without edges between them. The enrichment map annotation from the tutorial still keeps some edges between clusters. Maybe it is caused by the tight FDR cutoff. But I decided to continue with this, since the enrichment map looks good and the scale of the map is good.
+* Add legends manually. I used to expect that there are some automatic legends functions.
+* Have no idea about what to do to collapse the network to a theme network. But I realized that there is a paper assigned to be read. I followed it to create the theme network.
 
-
-### Th
+### Interpretation and Post analysis
+* Since the model that data is used for is studying the relationship between the expression level of genes for fatty acid and cholesterol synthesis and the consumption of glucose and glutamine, and I learned from the [paper](https://www.jci.org/articles/view/15593) that under the physiological conditions, lipid levels are mainly regulated by sterol regulatory element-binding proteins (SREBPs). Therefore, I decided to add drugs that regard SREBPs as targets into the post analysis. I looked up the target SREBPs DrugBank, and decided to add Doconexent, Fish Oil and Omega-3 fatty acids to the enrichment map (three drugs that target at SREBPs). 
+* Something that is not very cool I got. These three frugs only shared some genes with the pathway-“Metabolism of steroids”. This makes sense cause cholesterol is the sole precursor of steroids. But I expected to see something more amazing.
+* Other details can be found in the [notebook](https://github.com/bcb420-2024/Gen_Li/blob/main/A3_Data_set_Pathway_and_Network_Analysis/A3_Gen_LI.html)
 
 ## Conclusion and Outlook
-* 
+* I also want to try the other two analysis mentioned in the last part of the assignment (the detail about a gene set and dark matter)
+* Automation of GSEA and Cytoscape could be tried
