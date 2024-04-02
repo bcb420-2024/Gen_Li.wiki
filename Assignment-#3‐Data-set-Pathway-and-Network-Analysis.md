@@ -1,17 +1,24 @@
-## Goals: Take the ranked data that was created in Assignment #2 and perform non-thresholded pathway analysis on it. Then visualize the results using Cytoscape and the Enrichment map.
+## Goals: 
+Take the ranked data that was created in Assignment #2 and perform non-thresholded pathway analysis on it. Then visualize the results using Cytoscape and the Enrichment map.
 
-## Introduction
+## Introduction:
+In general, the original data with ID [GSE199089](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199089), was found in the [GEO](https://www.ncbi.nlm.nih.gov/geo/) database, published by a [paper](https://pubmed.ncbi.nlm.nih.gov/35534729/), which performs gene expression analysis of lung cancer H1299 cells in response to the presence or absence of glutamine or glucose or NH4+.
 
+In Assignment 1, the data was processed with quality control and normalization. Also all Ensembl IDs are mapped to HUGO gene symbols. The normalized data has HUGO gene symbols as its row names, sample IDs/conditions as its column names, each cell of the matrix contains the normalized expression value of each gene in each sample. 
+
+In Assignment 2, the differential Gene expression analysis were performed first on normalized data from Assignment 1 using edgeR package. Then all genes are sorted by the rank value calculated by the formula (-log10(pvalue) * sign(logFC)), which will be used in this assignment for non-thresholded gene set enrichment analysis.
 
 ## Estimate duration
 * Time estimated: 10 h
-* Taken 9 h
-* Date started: 2024-03-12
-* Date completed: 2024-03-12
+* Taken 13 h
+* Date started: 2024-03-31
+* Date completed: 2024-04-02
 
 ## Things done:
-### Us
-* Load the normalized data from A1
+
+### Non-thresholded Gene Set Enrichment Analysis
+* Non-thresholded gene set enrichment analysis was conducted using the ranked set of genes from the Assignment 2. Among many methods for the Gene Set Enrichment Analysis, I decided to use the GSEA method, which is a well-known and widely-used method (Ruth also taught this in class). Two files are required for the GSEA, a rank file (.rnk) and a pathway definition file (.gmt).
+* .rnk has been generated, which is the ranked gene list. .gmt file can be downloaded from the [Dr.Bader’s Lab website](http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/). I was confused at first, cause the newest version include some new data called PFOCR, which is not included in the example in the tutorial. I decided to use the data [Human_GO_AllPathways_withPFOCR_no_GO_iea_April_01_2024_symbol.gmt](http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/Human_GO_AllPathways_withPFOCR_no_GO_iea_April_01_2024_symbol.gmt), cause more data is better than less.
 
 
 ### Design the model & Perform the DE analysis
