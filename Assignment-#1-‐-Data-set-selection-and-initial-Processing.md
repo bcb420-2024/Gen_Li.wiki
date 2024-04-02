@@ -105,6 +105,42 @@ one2mul <- removed_blank_hugo[duplicated(removed_blank_hugo$ensembl_gene_id),]
 mul2one <- removed_blank_hugo[duplicated(removed_blank_hugo$hgnc_symbol),]
 ```
 
+### Normalization
+* Remove genes with low counts, specifically, I am going to filter the genes by counts per million (CPM). Exclude low counts with threshold 6.
+* I use density plot to see the distribution of the data before/after removing low counts and before/after normalization. Codes used recorded here:
+```
+# define the function for plotting of density plot 
+plot_density <- function(input_matrix, title) {
+  counts_density <- apply(log2(input_matrix), 2, density)
+  #calculate the limits across all the samples
+  xlim <- 0
+  ylim <- 0
+  
+  for (i in 1:length(counts_density)) {
+    xlim <- range(c(xlim, counts_density[[i]]$x))
+    ylim <- range(c(ylim, counts_density[[i]]$y))
+  }
+  cols <- rainbow(length(counts_density))
+  ltys <- rep(1, length(counts_density))
+    
+  
+  # to initialize the plot 
+  plot(counts_density[[1]], xlim = xlim, ylim = ylim, type="n",
+    ylab="Smoothing density of log2-CPM",
+    main=title, cex.lab = 0.85)
+  
+  #plot each line
+  for (i in 1:length(counts_density)) {
+    lines(counts_density[[i]], col=cols[i], lty=ltys[i])
+  }
+  
+  #create legend
+  legend("topright", colnames(input_matrix), col=cols, lty=ltys, cex=0.75,
+         border ="blue", text.col = "green4", 
+         merge = TRUE, bg = "gray90")
+}
+```
+
 
 ## Conclusion and Outlook
 * 
