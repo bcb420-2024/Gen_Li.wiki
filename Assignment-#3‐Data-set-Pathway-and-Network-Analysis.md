@@ -23,10 +23,9 @@ In Assignment 2, the differential Gene expression analysis were performed first 
 * The result of the GSEA is different. Though there are maybe some of the top hits gene sets for up-regulated and down-regulated genes can be found in both the analysis from assignment 2 and analysis in this assignment, most of gene sets/pathways are quite different. I think these two results can't be compared directly, cause we use different input genes, also we use different tools with different algorithms, different thresholds etc. Many conditions are various, and also the genesets/pathways database used are also different. So, the result should not be compared directly.
 * Other details can be found in the [notebook](https://github.com/bcb420-2024/Gen_Li/blob/main/A3_Data_set_Pathway_and_Network_Analysis/A3_Gen_LI.html)
 
-### Design the model & Perform the DE analysis
-* Si
-### Visualization for the DE results
-* I
+### Visualization for the DSEA results
+* I downloaded the Cutoscape App first, and install the EnrichmentMap, WordCloud, ClusterMaker and Autoannotate into Cytoscape. Then I tried to plot the Enrichment Map.
+* When choosing the FDR q-value cutoff. I struggled a bit. Since usually we use 0.05 as the threshold, but the recommended value of the tutorial is 0.0001. Since I got the GSEA result that a few hundreds or even a thousand gene sets are significant with the FDR threshold 0.25. So I think 0.0001 would be a better choice to filter out more gene sets.
 
 
 ### Th
