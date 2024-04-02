@@ -4,7 +4,7 @@ Confirm which data to use and perform initial processing on the data:
 
 ## Estimate duration
 * Time estimated: 10 h
-* Taken 3 h
+* Taken 5 h
 * Date started: 2024-02-15
 * Date completed: 2024-02-15
 
@@ -21,10 +21,89 @@ Confirm which data to use and perform initial processing on the data:
 * The data comes from RNA-sequencing
 * Confirm the data [GSE199089](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199089) is a good choice
 * Claim the dataset on the dataset signup page of the [Student Wiki](https://github.com/bcb420-2024/Student-wiki/wiki/BCB420--2024-Student-Wiki)
-###
+### Download data
+* Use the package [GEOquery](https://bioconductor.org/packages/release/bioc/html/GEOquery.html) to download the dataset directly from the database [GEO](https://www.ncbi.nlm.nih.gov/geo/). The data downloading codes could be useful in the future:
+```
+# Check if the data has been downloaded to the current wording directory, if yes, the data will not be re-downloaded, if not the data will be downloaded into a newly-created directory
+download_dir <- file.path(getwd())
+dataset <- "GSE199089"
 
-### Mak
-* 
+
+if (!file.exists(file.path(download_dir,dataset))) {
+  print(paste("Downloading Data from GEO to", getwd()))
+  getGEOSuppFiles(dataset, makeDirectory = TRUE, baseDir = getwd())
+  print("Successfully downloaded!")
+  
+} else if (
+  file.exists(file.path(download_dir,dataset)) 
+  && file.exists(file.path(download_dir, dataset, 
+                           paste(dataset, "_raw_counts.txt.gz", sep="")))) {
+  print(paste("The data has already been downloaded in", getwd()))
+}
+```
+* The data is loaded by `read.table()` function, and the details of the data could be displayed by `kable(expression_matrix[1:15,1:15], format = "html", align = 'c')`
+
+### Assess and clean and map the data
+* Check if there are negative values, NA, duplicated Genes in the expression matrix. Codes used recorded here:
+```
+# Check if there are negative values in the matrix
+if (sum(expression_matrix < 0) != 0) {
+  print("There are negative values in the matrix")
+} else {
+  print("No negative values found")
+}
+
+# Check if there are any NA value
+if (any(is.na(expression_matrix)) == TRUE) {
+  print("There are NA values in the matrix")
+} else {
+  print("No NA values found")
+}
+
+# Check if there are duplications in the Genes
+if (length(rownames(expression_matrix)[duplicated(rownames(expression_matrix))]) == 0) {
+  print("No Gene duplication")
+} else {
+  print("Gene Duplications found")
+}
+```
+* The gene symbol in the expression matrix are Ensembl IDs, which need to be mapped to the HUGO gene symbols, which was maintained by the HUGO Gene Nomenclature Committee ([HGNC](https://www.genenames.org/)). I ause the package [biomaRt](https://bioconductor.org/packages/release/bioc/html/biomaRt.html) to map the symbols. Main codes are recorded:
+```
+ensg_ids <- rownames(expression_matrix)
+
+#check to see if converted_ids.rds file exists
+converted_file <- "converted_ids.rds"
+if(file.exists(converted_file)){
+  conversion <- readRDS(converted_file)
+} else {
+  
+  # Convert Ensembl to HUGO
+  conversion <- getBM(
+    attributes = c("ensembl_gene_id","hgnc_symbol"), 
+    filters = c("ensembl_gene_id"), 
+    values = ensg_ids, 
+    mart = ensembl)
+  
+  saveRDS(conversion, converted_file)
+}
+```
+
+* After mapping, also need to check if there are mistakes for the mapping. Mainly check genes that do not have the proper mapping to the HUGO symbol or valid Ensembl ID:
+```
+# Genes that do not have valid Ensembl IDs in the biomaRt dataset
+nrow(expression_matrix) - length(which(rownames(expression_matrix) %in% conversion$ensembl_gene_id))
+
+# Number of genes that has valid Ensembl ids but no proper mapping to HUGO symbol
+sum(conversion$hgnc_symbol == "")
+
+removed_blank_hugo <- conversion[!conversion$hgnc_symbol == "",]
+
+# Check if one Ensembl map to multiple HUGO
+one2mul <- removed_blank_hugo[duplicated(removed_blank_hugo$ensembl_gene_id),]
+
+# Check if multiple Ensembl map to one HUGO
+mul2one <- removed_blank_hugo[duplicated(removed_blank_hugo$hgnc_symbol),]
+```
 
 
 ## Conclusion and Outlook
