@@ -38,11 +38,16 @@ There are 34550 gene sets in the Human MSigDB, which are divided into 9 major co
 Also, the 16090 gene sets in the Mouse MSigDB are divided into 6 major collections, and several subcollections. Generally, 
 
 #### When and where was it published? Was it published?
-Yes, it is published together with the [Gene Set Enrichment Analysis (GSEA)](https://www.pnas.org/doi/10.1073/pnas.0506580102) initially. which was published in 2005, on the Proceedings of the National Academy of Sciences journal. Then a few [updated version](https://academic.oup.com/bioinformatics/article/27/12/1739/257711) of MsigDB are published as well.
+Yes, it is published together with the [Gene Set Enrichment Analysis (GSEA)](https://www.pnas.org/doi/10.1073/pnas.0506580102) initially. which was published in 2005, on the Proceedings of the National Academy of Sciences journal. Then a few [updated version](https://academic.oup.com/bioinformatics/article/27/12/1739/257711) of MsigDB are published as well. [Subramanian, Tamayo, et al. (2005, PNAS)](https://www.pnas.org/content/102/43/15545)[Liberzon, et al. (2011, Bioinformatics)](https://doi.org/10.1093/bioinformatics/btr260), [Liberzon, et al. (2015, Cell Systems)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4707969/)[Castanza, et al. (2023, Nature Methods)](https://doi.org/10.1038/s41592-023-02014-7).
 
 #### Is this annotation set updated regularly or is it a static source?
+Yes, it is updated continuously, but not regularly. Usually it has a big update once a year.
 
+#### Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+The data can be found on the [website of MsigDB](https://www.gsea-msigdb.org/gsea/msigdb/index.jsp), the download page is [here](https://www.gsea-msigdb.org/gsea/downloads.jsp)
 
+#### How is the data formatted and released? Does it exist in some sort of standard file format?
+The data of MsigDB is 
 
 
 ## Conclusion and Outlook
