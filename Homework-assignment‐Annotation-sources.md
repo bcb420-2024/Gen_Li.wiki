@@ -9,7 +9,7 @@ Choose an annotation data set and summarize detailed information about it.
 I choose MsigDB for this assignment, since I used to use it in my analysis.
 
 ### Questions to answer
-*  What sort of data is it? What sort of information does it offer us?
+#### What sort of data is it? What sort of information does it offer us?
 The full name of MsigDB is Molecular Signatures Database, which is a resource of thousands of annotated gene sets to be used with GSEA software, divided into [Human](https://www.gsea-msigdb.org/gsea/msigdb/msigdb/human/collections.jsp) and [Mouse](https://www.gsea-msigdb.org/gsea/msigdb/msigdb/mouse/collections.jsp) collections. 
 
 There are 34550 gene sets in the Human MSigDB, which are divided into 9 major collections, and several subcollections. Those major collections are:
