@@ -38,7 +38,7 @@ There are 34550 gene sets in the Human MSigDB, which are divided into 9 major co
 Also, the 16090 gene sets in the Mouse MSigDB are divided into 6 major collections, and several subcollections. Generally, 
 
 #### When and where was it published? Was it published?
-Yes, it is published together with the [Gene Set Enrichment Analysis (GSEA)](https://www.pnas.org/doi/10.1073/pnas.0506580102) initially. which was published in 2005, on the Proceedings of the National Academy of Sciences journal. Then a few [updated version](https://academic.oup.com/bioinformatics/article/27/12/1739/257711) of MsigDB are published as well. [Subramanian, Tamayo, et al. (2005, PNAS)](https://www.pnas.org/content/102/43/15545)[Liberzon, et al. (2011, Bioinformatics)](https://doi.org/10.1093/bioinformatics/btr260), [Liberzon, et al. (2015, Cell Systems)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4707969/)[Castanza, et al. (2023, Nature Methods)](https://doi.org/10.1038/s41592-023-02014-7).
+Yes, it is published together with the [Gene Set Enrichment Analysis (GSEA)](https://www.pnas.org/doi/10.1073/pnas.0506580102) initially. which was published in 2005, on the Proceedings of the National Academy of Sciences journal. Then a few [updated version](https://academic.oup.com/bioinformatics/article/27/12/1739/257711) of MsigDB are published as well. [Liberzon, et al. (2011, Bioinformatics)](https://doi.org/10.1093/bioinformatics/btr260), [Liberzon, et al. (2015, Cell Systems)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4707969/), [Castanza, et al. (2023, Nature Methods)](https://doi.org/10.1038/s41592-023-02014-7).
 
 #### Is this annotation set updated regularly or is it a static source?
 Yes, it is updated continuously, but not regularly. Usually it has a big update once a year.
@@ -47,11 +47,14 @@ Yes, it is updated continuously, but not regularly. Usually it has a big update 
 The data can be found on the [website of MsigDB](https://www.gsea-msigdb.org/gsea/msigdb/index.jsp), the download page is [here](https://www.gsea-msigdb.org/gsea/downloads.jsp)
 
 #### How is the data formatted and released? Does it exist in some sort of standard file format?
-The data of MsigDB is 
+The data of MsigDB is formatted and released in Gene Matrix Transposed File Format (*.gmt) file format, which is a tab delimited file format that describes gene sets. In the GMT format, each row represents a gene set. Each gene set is described by a name, a description, and the genes in the gene set. 
+
+#### What identifiers are associated with these annotations?
+The data from MsigDB can be downloaded with NCBI (Entrez) Gene Identifiers or HUGO (HGNC) Gene Symbols. 
 
 
 ## Conclusion and Outlook
-* Th
+* MsigDB is very useful when performing enrichment analysis.
 
 
 
