@@ -6,11 +6,14 @@ Choose an annotation data set and summarize detailed information about it.
 * Taken 2 h
 
 ## Things done:
-I choose MsigDB for this assignment, since I used to use it in my analysis.
+I choose MsigDB (Molecular Signatures Database) for this assignment, since I used to use it in my analysis.
 
 ### Questions to answer
 #### What sort of data is it? What sort of information does it offer us?
-The full name of MsigDB is Molecular Signatures Database, which is a resource of thousands of annotated gene sets to be used with GSEA software, divided into [Human](https://www.gsea-msigdb.org/gsea/msigdb/msigdb/human/collections.jsp) and [Mouse](https://www.gsea-msigdb.org/gsea/msigdb/msigdb/mouse/collections.jsp) collections. 
+
+MsigDB offers a comprehensive collection of gene sets that represent specific biological pathways, processes, or functions. 
+
+MsigDB, which is a resource of thousands of annotated gene sets to be used with GSEA software, divided into [Human](https://www.gsea-msigdb.org/gsea/msigdb/msigdb/human/collections.jsp) and [Mouse](https://www.gsea-msigdb.org/gsea/msigdb/msigdb/mouse/collections.jsp) collections. 
 
 There are 34550 gene sets in the Human MSigDB, which are divided into 9 major collections, and several subcollections. Those major collections are:
 
@@ -32,11 +35,12 @@ There are 34550 gene sets in the Human MSigDB, which are divided into 9 major co
 
 - C8: cell type signature gene sets: Gene sets that contain curated cluster markers for cell types identified in single-cell sequencing studies of human tissue.
 
-
-
-
-
 Also, the 16090 gene sets in the Mouse MSigDB are divided into 6 major collections, and several subcollections. Generally, 
+
+#### When and where was it published? Was it published?
+Yes, it is published together with the [Gene Set Enrichment Analysis (GSEA)](https://www.pnas.org/doi/10.1073/pnas.0506580102) initially. which was published in 2005, on the Proceedings of the National Academy of Sciences journal. Then a few [updated version](https://academic.oup.com/bioinformatics/article/27/12/1739/257711) of MsigDB are published as well.
+
+#### Is this annotation set updated regularly or is it a static source?
 
 
 
