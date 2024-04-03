@@ -24,6 +24,15 @@ Run the g:Profiler with the parameters indicated above.
 - For REAC:R-HSA-168256, it has 2052 genes in total
 - For WP:WP3945, it has 60 genes in total
 
+#### How many genes from our query are found in the above genesets?
+- For GO:0002376, 287 genes
+- For REAC:R-HSA-168256, 218 genes
+- For WP:WP3945, 27 genes
+
+#### Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+
+Yes, it changed the results. All returned gene sets with less than 5 genes or more than 200 genes are excluded. But for the top return discussed above in the first question, only the top return for Wiki Pathways did not change, since WP:WP3945 only has 60 genes in total.
+
 
 ## Conclusion and Outlook
 * Ms
