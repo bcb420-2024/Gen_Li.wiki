@@ -10,6 +10,7 @@ You can reach me at reaganree.li@mail.utoronto.ca
 4. [Assignment #1-Data set selection and initial Processing](https://github.com/bcb420-2024/Gen_Li/wiki/Assignment-%231-%E2%80%90-Data-set-selection-and-initial-Processing)
 5. [Homework assignment-Annotation sources](https://github.com/bcb420-2024/Gen_Li/wiki/Homework-assignment%E2%80%90Annotation-sources)
 6. [Assignment #2-Differential Gene expression and Preliminary ORA](https://github.com/bcb420-2024/Gen_Li/wiki/Assignment-%232%E2%80%90Differential-Gene-expression-and-Preliminary-ORA)
-7. [Assignment #3-Data set Pathway and Network Analysis]()
+7. [Assignment #3-Data set Pathway and Network Analysis](https://github.com/bcb420-2024/Gen_Li/wiki/Assignment-%233%E2%80%90Data-set-Pathway-and-Network-Analysis)
+8. [Homework assignment ‐ G:Profiler](https://github.com/bcb420-2024/Gen_Li/wiki/Homework-assignment-%E2%80%90-G:Profiler)
 
 ## Materials and Readings Journal Entries
