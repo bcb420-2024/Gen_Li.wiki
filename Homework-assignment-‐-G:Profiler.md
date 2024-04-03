@@ -33,9 +33,15 @@ Run the g:Profiler with the parameters indicated above.
 
 Yes, it changed the results. All returned gene sets with less than 5 genes or more than 200 genes are excluded. But for the top return discussed above in the first question, only the top return for Wiki Pathways did not change, since WP:WP3945 only has 60 genes in total.
 
+#### Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+Since ovarian cancer is classified into four molecular subtypes: mesenchymal, proliferative, immunoreactive, and differentiated. I think this list represents the immunoreactive subtype, since the top return of the analysis from each data sources are highly-related to immune process.
+
+#### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+
+It is not found in the result with size limit from 5 to 200. But it is found in multiple pathways (GO:0050896(response to stimulus), GO:0006950(response to stress), GO:0051716(cellular response to stimulus), GO:0048518(positive regulation of biological process)) with the size range from 2 to 10000.
 
 ## Conclusion and Outlook
-* Ms
+* I like g:Profiler, the easiest to use tool I have ever met.
 
 
 
