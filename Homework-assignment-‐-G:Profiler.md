@@ -38,7 +38,7 @@ Since ovarian cancer is classified into four molecular subtypes: mesenchymal, pr
 
 #### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
-It is not found in the result with size limit from 5 to 200. But it is found in multiple pathways (GO:0050896(response to stimulus), GO:0006950(response to stress), GO:0051716(cellular response to stimulus), GO:0048518(positive regulation of biological process)) with the size range from 2 to 10000.
+It is not found in the result with size limit from 5 to 200. But it is found in multiple pathways (GO:0051716(cellular response to stimulus), GO:0050896(response to stimulus), GO:0006950(response to stress), GO:0048518(positive regulation of biological process)) with the size range from 2 to 10000.
 
 ## Conclusion and Outlook
 * I like g:Profiler, the easiest to use tool I have ever met.
