@@ -28,7 +28,7 @@ Perform a GSEA pre-ranked analysis with the given ranked gene list to compare me
 **NES:** 2.557222 \
 **FDR:** 0.0 \
 **Leading edge genes number:** 82 \
-**Top gene:** FBN1 \
+**Top gene:** FBN1 
 
 
 #### Immunoreactive subtype
@@ -38,7 +38,7 @@ Perform a GSEA pre-ranked analysis with the given ranked gene list to compare me
 **NES:** -2.8833098 \
 **FDR:** 0.0 \
 **Leading edge genes number:** 58 \
-**Top gene:** GBP4 \
+**Top gene:** GBP4 
 
 ## Conclusion and Outlook
 * Keep working...
