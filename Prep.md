@@ -1,1 +1,15 @@
-[R basic preparation.pdf](https://github.com/bcb420-2024/Gen_Li/files/14860796/R.basic.preparation.pdf)
+<img width="355" alt="Screenshot 2024-01-22 at 2 10 16 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/115f3e22-98f1-4af0-a630-5c5821830ee4">
+<img width="675" alt="Screenshot 2024-01-22 at 2 12 58 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/1bdc2941-978e-461c-a36d-d6cb7322fed3">
+<img width="385" alt="Screenshot 2024-01-22 at 2 19 09 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/a09f799c-8f82-45fe-84d1-8f97da54e28e">
+<img width="420" alt="Screenshot 2024-01-22 at 2 25 09 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/8d40b3ba-fdd8-42e9-ad65-cfb5ff9fdef9">
+<img width="588" alt="Screenshot 2024-01-22 at 2 31 55 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/1eca930e-570f-4aa8-9f46-8cef25766ae4">
+<img width="702" alt="Screenshot 2024-01-22 at 2 41 57 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/82f7fc35-d7a7-4c0f-ac36-c0ec0e68e912">
+<img width="686" alt="Screenshot 2024-01-22 at 11 21 45 AM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/f1cfa86d-0d3b-4cff-b086-ad19226c4494">
+<img width="661" alt="Screenshot 2024-01-22 at 11 44 04 AM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/8dea6b27-55b8-4425-88cc-b1e0d028af91">
+<img width="482" alt="Screenshot 2024-01-22 at 11 59 31 AM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/884073ac-b324-4880-b68c-19a90258d894">
+<img width="342" alt="Screenshot 2024-01-22 at 12 02 38 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/604c81aa-c781-4e48-939e-f9b7a13ed045">
+<img width="706" alt="Screenshot 2024-01-22 at 12 03 38 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/bbd59811-77cf-4c26-a71b-ee826421df55">
+<img width="716" alt="Screenshot 2024-01-22 at 12 08 59 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/93a35701-6589-44e7-829f-a75100ac3b13">
+<img width="781" alt="Screenshot 2024-01-22 at 12 10 51 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/0be2245c-fa85-484e-bfb2-ab35d282fc17">
+<img width="418" alt="Screenshot 2024-02-13 at 7 04 37 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/4db59993-8527-4133-b5fc-890da6a3dc11">
+<img width="457" alt="Screenshot 2024-02-13 at 7 05 29 PM" src="https://github.com/bcb420-2024/Gen_Li/assets/90350002/8067e809-5378-4e80-bcda-b20562a923a2">
