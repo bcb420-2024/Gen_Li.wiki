@@ -23,21 +23,21 @@ Perform a GSEA pre-ranked analysis with the given ranked gene list to compare me
 
 #### Mesenchymal subtype
 - **Top gene set:** HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION \
-- **Pvalue:** 0.0 \
-- **ES:** 0.8653797 \
-- **NES:** 2.557222 \
-- **FDR:** 0.0 \
-- **Leading edge genes number:** 82 \
+- **Pvalue:** 0.0 
+- **ES:** 0.8653797 
+- **NES:** 2.557222 
+- **FDR:** 0.0
+- **Leading edge genes number:** 82 
 - **Top gene:** FBN1 
 
 
 #### Immunoreactive subtype
-- **Top gene set:** HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE \
-- **Pvalue:** 0.0 \
-- **ES:** -0.8557666 \
-- **NES:** -2.8833098 \
-- **FDR:** 0.0 \
-- **Leading edge genes number:** 58 \
+- **Top gene set:** HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE 
+- **Pvalue:** 0.0 
+- **ES:** -0.8557666 
+- **NES:** -2.8833098 
+- **FDR:** 0.0 
+- **Leading edge genes number:** 58 
 - **Top gene:** GBP4 
 
 ## Conclusion and Outlook
