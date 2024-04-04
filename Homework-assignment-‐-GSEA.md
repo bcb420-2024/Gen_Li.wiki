@@ -26,11 +26,11 @@ Perform a GSEA pre-ranked analysis with the given ranked gene list to compare me
 
 
 #### Immunoreactive subtype
-**Top gene set:**
-pvalue:
-ES:
-NES:
-FDR:
+**Top gene set:
+**pvalue:
+**ES:
+**NES:
+**FDR:
 
 ## Conclusion and Outlook
 * I
