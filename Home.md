@@ -17,4 +17,4 @@ You can reach me at reaganree.li@mail.utoronto.ca
 
 
 ## Materials and Readings Journal Entries
-1. [General-course-prep-and-R-Refresher](https://github.com/bcb420-2024/Gen_Li/wiki/General-course-prep-and-R-Refresher)
+\alpha. [General-course-prep-and-R-Refresher](https://github.com/bcb420-2024/Gen_Li/wiki/General-course-prep-and-R-Refresher)
