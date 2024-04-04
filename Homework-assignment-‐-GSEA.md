@@ -19,7 +19,7 @@ Perform a GSEA pre-ranked analysis with the given ranked gene list to compare me
 - For minumum geneses size of 15, cause GSEA statistics will not be reliable for gene-set containing a small number of genes.
 - For number of permutations, the number of permutations is the number of times that the gene-sets will be randomized in order to create a null distribution to calculate the FDR. I just use it as default value (1000).
 
-
+### What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 
 ## Conclusion and Outlook
 * I
