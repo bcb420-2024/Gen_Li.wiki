@@ -22,7 +22,7 @@ Perform a GSEA pre-ranked analysis with the given ranked gene list to compare me
 ### What is the top gene set returned for the Mesenchymal subtype? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 
 #### Mesenchymal subtype
-**Top gene set:*
+**Top gene set:**
 **pvalue:**
 **ES:**
 **NES:**
@@ -30,7 +30,7 @@ Perform a GSEA pre-ranked analysis with the given ranked gene list to compare me
 
 
 #### Immunoreactive subtype
-**Top gene set:*
+**Top gene set:**
 **pvalue:**
 **ES:**
 **NES:**
