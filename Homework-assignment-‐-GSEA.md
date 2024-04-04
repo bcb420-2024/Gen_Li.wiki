@@ -22,7 +22,7 @@ Perform a GSEA pre-ranked analysis with the given ranked gene list to compare me
 ### What is the top gene set returned for the Mesenchymal subtype? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 
 #### Mesenchymal subtype
-- **Top gene set:** HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION \
+- **Top gene set:** HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION 
 - **Pvalue:** 0.0 
 - **ES:** 0.8653797 
 - **NES:** 2.557222 
