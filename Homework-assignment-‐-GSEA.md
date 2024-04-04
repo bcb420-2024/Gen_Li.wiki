@@ -23,18 +23,22 @@ Perform a GSEA pre-ranked analysis with the given ranked gene list to compare me
 
 #### Mesenchymal subtype
 **Top gene set:**
-**pvalue:**
+**Pvalue:**
 **ES:**
 **NES:**
 **FDR:**
+**Leading edge genes number:**
+**Top gene:**
 
 
 #### Immunoreactive subtype
 **Top gene set:**
-**pvalue:**
+**Pvalue:**
 **ES:**
 **NES:**
 **FDR:**
+**Leading edge genes number:**
+**Top gene:**
 
 ## Conclusion and Outlook
 * I
